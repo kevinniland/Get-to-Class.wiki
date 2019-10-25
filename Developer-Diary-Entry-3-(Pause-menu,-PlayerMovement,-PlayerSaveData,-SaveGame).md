@@ -22,4 +22,12 @@ In SaveGameState, we call the SavePlayerData function from the SaveGame script a
 
 In LoadGameState, we create a Vector3 that will contain the player's saved postion. From here, we retrieve the saved player's x, y, and z positions and store them in the Vector3. We then set the current position of the player to that of the saved position.
 
-Finish...
+# Player save data
+In this script, we save data related to the player, such as their position when the game was saved. We have one variable, a float array that will store the vector coordinates of the player.
+
+We have one function, PlayerSaveData. We pass in a reference to the PlayerMovement script. Create a new float array of size 3. We then pass in the 3 different transform positions of the player (x, y, and z).
+
+# Save Game
+In the SaveGame script, we first mark the class as static. This is done to prevent multiple versions of the same save from being created. 
+
+In SavePlayerData, we pass in a reference to the PlayerMovement script. We create construct a BinaryFormatter which will be used to serialize the player save data and a file stream. 
