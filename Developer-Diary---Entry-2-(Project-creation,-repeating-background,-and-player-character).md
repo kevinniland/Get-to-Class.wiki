@@ -29,4 +29,4 @@ In Update, we only call the Move method.
 
 In Move, we get an input from the user first (deltaX). After that, we calculate the new position of the player by adding the player input to the current position of the player. These two lines of code will move the player along the X axis. This script does not move the player alongside the Y axis i.e jumping. To ensure the player doesn't move up or down, we simply create a deltaY variable, get the vertical axis and "add" it to the current Y position of the player (in reality, this doesn't change ever). Finally, we set the player's overall new position to a new Vector2 and pass in the calculated X position and transform.position.y.
 
-That concludes the second development diary for "Get to Class". In the next entry, we will look at 
+That concludes the second development diary for "Get to Class". In the next entry, we will look at the pause menu, more player movement, player save data, and the save game.
