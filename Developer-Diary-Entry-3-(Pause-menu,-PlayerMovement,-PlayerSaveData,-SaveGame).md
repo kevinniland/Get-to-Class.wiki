@@ -30,4 +30,10 @@ We have one function, PlayerSaveData. We pass in a reference to the PlayerMoveme
 # Save Game
 In the SaveGame script, we first mark the class as static. This is done to prevent multiple versions of the same save from being created. 
 
-In SavePlayerData, we pass in a reference to the PlayerMovement script. We create construct a BinaryFormatter which will be used to serialize the player save data and a file stream. 
+In SavePlayerData, we pass in a reference to the PlayerMovement script. We create construct a BinaryFormatter which will be used to serialize the player save data and a file stream. We specify a save file path using "Application.persistentDataPath". We then use "FileStream" create a new file at that location.
+
+We then created a "PlayerSaveData" object and serialized the filestream and save data.
+
+In LoadPlayerData, we load the save data by checking if a save file exists at the specified file path. If there is, open the file, deserialize it and return the data. 
+
+That concludes the third developer diary. In the next one, we will take a look at creating the enemy characters.
