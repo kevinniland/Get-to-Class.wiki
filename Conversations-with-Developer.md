@@ -1,0 +1,1 @@
+Below are just some of the conversations I had with the developer, some of which include discussions on small changes to the game.
